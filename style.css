@@ -1,0 +1,35 @@
+body {
+    background-color:mintcream;
+    width: 100%;
+}
+
+h1 {
+    color:cadetblue;
+    font-weight: bold;
+}
+
+li {
+    color:cadetblue;
+    font-size: large;
+}
+
+table, th, td {
+    border: 1px solid cadetblue;
+    border-collapse: collapse;
+}
+
+.author {
+    width: 120px;
+}
+
+.title {
+    width: 250px;
+}
+
+.genre {
+    width: 100px;
+}
+
+.reason {
+    width: 120px;
+}
